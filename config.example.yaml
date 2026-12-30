@@ -1,0 +1,5 @@
+# Example only. Never commit real contest identifiers, account names,
+# entry ids, or credentials. Copy to config.yaml (gitignored) for local use.
+current_score: 80        # invented example score of the live entry
+candidate_score: 85      # invented example score of the cover-only candidate
+rounds_left: 2           # judging rounds remaining, including the current one
